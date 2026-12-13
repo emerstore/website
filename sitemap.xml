@@ -61,4 +61,304 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/"/>
   </url>
+  <url>
+    <loc>https://www.emerstore.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/about/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/pt/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/about/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/es/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/about/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/fr/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/about/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/de/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/about/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/it/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/about/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/pt/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/es/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/de/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/it/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/pt/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/es/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/fr/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/de/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/it/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/pt/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/es/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/fr/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/de/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/it/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/disclaimer/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/pt/disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/disclaimer/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/es/disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/disclaimer/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/fr/disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/disclaimer/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/de/disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/disclaimer/"/>
+  </url>
+  <url>
+    <loc>https://www.emerstore.com/it/disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.emerstore.com/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.emerstore.com/pt/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.emerstore.com/es/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.emerstore.com/fr/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.emerstore.com/de/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.emerstore.com/it/disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.emerstore.com/disclaimer/"/>
+  </url>
 </urlset>

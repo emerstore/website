@@ -241,6 +241,19 @@ function getInitialLanguage() {
   return "en";
 }
 
+function getCurrentSubRoute() {
+  const managedRoutes = ["/about/", "/contact/", "/privacy-policy/", "/terms/", "/disclaimer/"];
+  let path = window.location.pathname.toLowerCase();
+  if (!path.endsWith("/")) path += "/";
+  for (const l of SUPPORTED_LANGS) {
+    if (l !== "en" && path.startsWith(`/${l}/`)) {
+      path = path.slice(l.length + 1);
+      break;
+    }
+  }
+  return managedRoutes.includes(path) ? path : null;
+}
+
 function updateInternalLinks(lang) {
   const prefix = lang === "en" ? "" : `/${lang}`;
   const managedRoutes = ["/about/", "/contact/", "/privacy-policy/", "/terms/", "/disclaimer/"];
@@ -251,13 +264,18 @@ function updateInternalLinks(lang) {
       return;
     }
 
-    // Normaliza links da marca/home
+    // Normaliza links da marca/home e âncora #collection
+    if (rawHref === "/#collection" || SUPPORTED_LANGS.some((l) => l !== "en" && rawHref === `/${l}/#collection`)) {
+      anchor.setAttribute("href", `${LANG_PATHS[lang]}#collection`);
+      return;
+    }
+
     if (rawHref === "/" || SUPPORTED_LANGS.some((l) => l !== "en" && (rawHref === `/${l}` || rawHref === `/${l}/`))) {
       anchor.setAttribute("href", LANG_PATHS[lang]);
       return;
     }
 
-    // Preserva o idioma ao navegar para páginas internas futuras
+    // Preserva o idioma ao navegar para páginas internas
     for (const route of managedRoutes) {
       if (rawHref === route || SUPPORTED_LANGS.some((l) => l !== "en" && rawHref === `/${l}${route}`)) {
         anchor.setAttribute("href", `${prefix}${route}`);
@@ -270,6 +288,7 @@ function updateInternalLinks(lang) {
 function applyTranslations(lang) {
   const activeLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
   const dict = translations[activeLang];
+  const isSubPage = Boolean(getCurrentSubRoute());
 
   document.documentElement.lang = activeLang;
 
@@ -281,17 +300,19 @@ function applyTranslations(lang) {
     }
   });
 
-  // Atualiza SEO meta tags dinâmicas
-  if (dict.meta_title) document.title = dict.meta_title;
+  // Atualiza SEO meta tags dinâmicas apenas na Home para não sobrescrever subpáginas
+  if (!isSubPage) {
+    if (dict.meta_title) document.title = dict.meta_title;
 
-  const metaDesc = document.querySelector('meta[name="description"]');
-  if (metaDesc && dict.meta_description) metaDesc.setAttribute("content", dict.meta_description);
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && dict.meta_description) metaDesc.setAttribute("content", dict.meta_description);
 
-  const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle && dict.og_title) ogTitle.setAttribute("content", dict.og_title);
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle && dict.og_title) ogTitle.setAttribute("content", dict.og_title);
 
-  const ogDesc = document.querySelector('meta[property="og:description"]');
-  if (ogDesc && dict.og_description) ogDesc.setAttribute("content", dict.og_description);
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc && dict.og_description) ogDesc.setAttribute("content", dict.og_description);
+  }
 
   const select = document.getElementById("language-select");
   if (select) select.value = activeLang;
@@ -304,13 +325,21 @@ function handleLanguageChange(newLang) {
   const targetLang = SUPPORTED_LANGS.includes(newLang) ? newLang : "en";
   localStorage.setItem("emer-language", targetLang);
 
-  // Atualiza imediatamente todo o conteúdo da página
+  const subRoute = getCurrentSubRoute();
+  const targetPrefix = targetLang === "en" ? "" : `/${targetLang}`;
+
+  if (subRoute) {
+    const targetSubUrl = `${targetPrefix}${subRoute}`;
+    if (window.location.pathname !== targetSubUrl) {
+      window.location.assign(targetSubUrl);
+    }
+    return;
+  }
+
   applyTranslations(targetLang);
 
-  // Atualiza a URL correspondente para SEO e compartilhamento sem quebrar o estado
   const targetPath = LANG_PATHS[targetLang];
   if (window.location.pathname !== targetPath) {
-    // Se estiver na home (raiz ou /lang/), navega para a URL SEO do idioma escolhido
     const isHome = window.location.pathname === "/" || SUPPORTED_LANGS.some(
       (l) => l !== "en" && (window.location.pathname === `/${l}` || window.location.pathname === `/${l}/`)
     );
