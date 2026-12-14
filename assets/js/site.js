@@ -319,6 +319,9 @@ function applyTranslations(lang) {
 
   localStorage.setItem("emer-language", activeLang);
   updateInternalLinks(activeLang);
+  if (!getCookieConsent() && document.getElementById("emer-cookie-banner")) {
+    renderCookieBanner(activeLang);
+  }
 }
 
 function handleLanguageChange(newLang) {
@@ -362,4 +365,111 @@ document.addEventListener("DOMContentLoaded", () => {
   if (year) {
     year.textContent = new Date().getFullYear();
   }
+
+  initCookieConsent(initialLang);
 });
+
+const COOKIE_TEXTS = {
+  en: {
+    eyebrow: "PRIVACY & COOKIES",
+    text: "We use essential storage for language preferences and security, and may use partner analytics or affiliate cookies to improve your experience. Read our ",
+    link: "Privacy Policy",
+    essential: "Essential only",
+    accept: "Accept all"
+  },
+  pt: {
+    eyebrow: "PRIVACIDADE E COOKIES",
+    text: "Utilizamos armazenamento essencial para idioma e segurança, e podemos usar cookies de parceiros e afiliados para melhorar sua experiência. Leia nossa ",
+    link: "Política de Privacidade",
+    essential: "Apenas essenciais",
+    accept: "Aceitar todos"
+  },
+  es: {
+    eyebrow: "PRIVACIDAD Y COOKIES",
+    text: "Utilizamos almacenamiento esencial para idioma y seguridad, y podemos emplear cookies de socios y afiliados para mejorar tu experiencia. Consulta nuestra ",
+    link: "Política de Privacidad",
+    essential: "Solo esenciales",
+    accept: "Aceptar todas"
+  },
+  fr: {
+    eyebrow: "CONFIDENTIALITÉ & COOKIES",
+    text: "Nous utilisons un stockage essentiel pour la langue et la sécurité, ainsi que d'éventuels cookies partenaires et d'affiliation pour améliorer votre expérience. Consultez notre ",
+    link: "Politique de Confidentialité",
+    essential: "Essentiels uniquement",
+    accept: "Tout accepter"
+  },
+  de: {
+    eyebrow: "DATENSCHUTZ & COOKIES",
+    text: "Wir verwenden essenziellen Speicher für Sprache und Sicherheit sowie ggf. Partner- und Affiliate-Cookies zur Verbesserung Ihres Erlebnisses. Lesen Sie unsere ",
+    link: "Datenschutzerklärung",
+    essential: "Nur essenzielle",
+    accept: "Alle akzeptieren"
+  },
+  it: {
+    eyebrow: "PRIVACY E COOKIE",
+    text: "Utilizziamo archiviazione essenziale per lingua e sicurezza e potremmo usare cookie di partner e affiliazione per migliorare la tua esperienza. Leggi la nostra ",
+    link: "Informativa sulla Privacy",
+    essential: "Solo essenziali",
+    accept: "Accetta tutti"
+  }
+};
+
+function getCookieConsent() {
+  try {
+    const raw = localStorage.getItem("emer-cookie-consent");
+    return raw ? JSON.parse(raw) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function saveCookieConsent(level) {
+  const payload = {
+    level: level, // "all" or "essential"
+    timestamp: new Date().toISOString()
+  };
+  try {
+    localStorage.setItem("emer-cookie-consent", JSON.stringify(payload));
+  } catch (e) {}
+  window.dispatchEvent(new CustomEvent("emer:consent", { detail: payload }));
+  const banner = document.getElementById("emer-cookie-banner");
+  if (banner) banner.setAttribute("hidden", "");
+}
+
+function renderCookieBanner(lang) {
+  const activeLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
+  const copy = COOKIE_TEXTS[activeLang];
+  const prefix = activeLang === "en" ? "" : `/${activeLang}`;
+  const privacyHref = `${prefix}/privacy-policy/`;
+
+  let banner = document.getElementById("emer-cookie-banner");
+  if (!banner) {
+    banner = document.createElement("aside");
+    banner.id = "emer-cookie-banner";
+    banner.className = "cookie-banner";
+    banner.setAttribute("role", "region");
+    banner.setAttribute("aria-label", copy.eyebrow);
+    document.body.appendChild(banner);
+  }
+
+  banner.innerHTML = `
+    <div class="cookie-copy">
+      <span class="cookie-eyebrow">${copy.eyebrow}</span>
+      <p>${copy.text}<a href="${privacyHref}">${copy.link}</a>.</p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn cookie-btn-essential" id="cookie-essential-btn">${copy.essential}</button>
+      <button type="button" class="cookie-btn cookie-btn-accept" id="cookie-accept-btn">${copy.accept}</button>
+    </div>
+  `;
+
+  document.getElementById("cookie-essential-btn").addEventListener("click", () => saveCookieConsent("essential"));
+  document.getElementById("cookie-accept-btn").addEventListener("click", () => saveCookieConsent("all"));
+}
+
+function initCookieConsent(lang) {
+  const existing = getCookieConsent();
+  if (!existing) {
+    renderCookieBanner(lang);
+  }
+}
