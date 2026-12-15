@@ -98,5 +98,67 @@
     </div>
     <p>&copy; <span id="year"></span> EMER STORE. All rights reserved.</p>
   </footer>
+
+  <script>
+  (function () {
+    const STORAGE_KEY = 'emerstore_gclid';
+    const EXPIRY_DAYS = 60;
+
+    function getGclid() {
+      const params = new URLSearchParams(window.location.search);
+      const urlGclid = params.get('gclid');
+
+      if (urlGclid) {
+        const payload = {
+          value: urlGclid,
+          expires: Date.now() + EXPIRY_DAYS * 24 * 60 * 60 * 1000
+        };
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        } catch (e) {}
+        return urlGclid;
+      }
+
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        if (saved && saved.value && saved.expires > Date.now()) {
+          return saved.value;
+        }
+      } catch (e) {}
+
+      return null;
+    }
+
+    function decorateAffiliateLinks() {
+      const gclid = getGclid();
+      if (!gclid) return;
+
+      const cleanTid = gclid.replace(/[^a-zA-Z0-9]/g, '').slice(0, 24);
+      const links = document.querySelectorAll('a[href]');
+
+      links.forEach(function (link) {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('mailto:')) return;
+
+        if (href.includes('clickbank.net') || href.includes('hop.')) {
+          try {
+            const url = new URL(href, window.location.origin);
+            url.searchParams.set('gclid', gclid);
+            if (cleanTid) {
+              url.searchParams.set('tid', cleanTid);
+            }
+            link.setAttribute('href', url.toString());
+          } catch (e) {}
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', decorateAffiliateLinks);
+    } else {
+      decorateAffiliateLinks();
+    }
+  })();
+  </script>
 </body>
 </html>
